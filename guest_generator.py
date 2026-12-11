@@ -276,7 +276,7 @@ def gen_nickname():
     }
     digits = ''.join(random.choice(string.digits) for _ in range(4))
     suffix = ''.join(superscript[d] for d in digits)
-    return ('TOM_TxP_' + suffix).encode('utf-8')
+    return ('AYAN_FF_' + suffix).encode('utf-8')
 
 
 def pick_unique_ips(region_upper, count):
