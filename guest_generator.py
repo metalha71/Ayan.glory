@@ -123,7 +123,7 @@ LOGIN_RETRY_WAIT   = 0.28
 REGION_RETRY_WAIT  = 0.5
 
 CONFIG = {
-    "nick_prefix":      "TOM_TxP_",
+    "nick_prefix":      "AYAN_FF_",
     "nick_max_len":     12,
     "rarity_threshold": 4,
 }
