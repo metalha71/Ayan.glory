@@ -812,9 +812,9 @@ class AccountGenerator:
     """
 
     @staticmethod
-    def generate_batch(count=4, region="BD", prefix="TOM_TxP_",
+    def generate_batch(count=4, region="BD", prefix="AYAN_FF_",
                        active_mode=True, callback=None):
-        CONFIG["nick_prefix"] = (prefix or "TOM_TxP_")[:8]
+        CONFIG["nick_prefix"] = (prefix or "AYAN_FF_")[:8]
         region_str = str(region or "BD").upper()
         is_ghost = (region_str == "GHOST")
         if is_ghost:
